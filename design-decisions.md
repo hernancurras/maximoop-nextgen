@@ -31,7 +31,7 @@ The rudder hangs on the transom, on a vertical axis at u 1205, and part of the b
 
 - **Why:** there is no tube through the bottom of the hull and no bearing under water. The rudder comes off for transport. The MaxiMOOP Dewi, of Aberystwyth University, already used a transom-hung rudder.
 - **Blade:** NACA 0012, 270 span, chord 140 to 100, 0.0324 m². Sheet A-06.
-- **Open:** pintles, gudgeons and the core of the blade.
+- **Open:** pintles, gudgeons and the core of the blade. Protection against weed is [P4](open-points.md#p4-weed-on-the-rudder).
 
 ## D2. Electrical architecture
 
@@ -47,7 +47,7 @@ Corrections to the first version of the diagrams, which is in [`diagrams/`](http
 | 12 V supply | Optional, only for a wind sensor that needs it. No actuator uses 12 V |
 | WiFi | Only for debugging and loading code. Off during missions |
 
-**Open:** the separate supply for the servos (8.4 V at most) and the logic level between the Pi and the microcontrollers.
+**Open:** the separate supply for the servos (8.4 V at most) and the logic level between the Pi and the microcontrollers. Whether the Pi stays on during a mission is [P6](open-points.md#p6-raspberry-pi-on-missions).
 
 ## D3. Low energy is a requirement
 
@@ -58,7 +58,7 @@ Every load has to justify its consumption, and whatever is not needed to navigat
 - **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m², of another section and without a tail, was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017).
 - **Version to build:** tail only. A flap of 30 % linked to the tail would add about 5–20 % to the average speed towards a target in the prediction model, most in light wind. It stays as a later version, and the ribs carry its hinge line.
 - **Alternatives kept:** the two [soft rigs](soft%20Sail/), on the same mast position.
-- **Open:** power and signal across the rotating joint. A slip ring is drawn.
+- **Open:** power and signal across the rotating joint. A slip ring is drawn. The evidence for a symmetric section is [P1](open-points.md#p1-evidence-for-the-symmetric-wing).
 
 CAD in [`rigid wing Sail/`](rigid%20wing%20Sail/), with the [computed performance](rigid%20wing%20Sail/performance.md) and the [build notes](rigid%20wing%20Sail/build-notes.md).
 
@@ -94,7 +94,7 @@ Details in [`solar power/`](solar%20power/).
 
 - **Forward, at u 500,** with a closed box around the mast foot. A leak at the mast stays in the box or in the forward compartment, which has no hatch.
 - **Aft, at u 1125,** behind the rudder hatch. It isolates the fittings of the transom, but it holds only about 1.7 L.
-- **Reserve buoyancy of about 7 L** aft of the main hatch, because the aft bulkhead does not limit the flooding of the centre. Its place is still open.
+- **Reserve buoyancy of about 7 L** aft of the main hatch, because the aft bulkhead does not limit the flooding of the centre. Its place is still open, see [P5](open-points.md#p5-place-of-the-reserve-buoyancy).
 - **Why not a bulkhead at u 800 or 900:** both were studied and hold more buoyancy, but they get in the way of the sheet loop of the sloop, and the one at u 800 also of the main hatch.
 
 Volumes in [`weight and stability/`](weight%20and%20stability/).
@@ -154,6 +154,8 @@ Estimated moment at the stock at 1.5 m/s. Positive means that the blade returns 
 | Mission | Blue Trail SER-2010 or SER-2020 | B |
 
 - **Why:** a mission needs at least 25 kg·cm at the stock, to stay above the surfing peak. The two first servos give about half of that peak. They are cheap and enough for light wind, with limits on angle and speed.
+
+- **Open:** the servo inside the mission units, [P2](open-points.md#p2-servo-inside-the-mission-unit), and the overload protection of module B, [P3](open-points.md#p3-overload-protection-in-module-b).
 
 Limits and torques in [`rudder drive/`](rudder%20drive/#servos).
 
