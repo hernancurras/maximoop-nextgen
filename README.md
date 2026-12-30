@@ -7,6 +7,10 @@ This repository contains the next generation of the [MaxiMOOP](https://www.sailb
 
 The original designs, plans and electrical diagrams of the V3 are in the reference repository, [hernancurras/maximoop](https://github.com/hernancurras/maximoop). If you have any problem or suggestion on the design please file an issue.
 
+The original MaxiMOOP is a small boat designed as a joint project between the U.S. Naval Academy and Aberystwyth University specifically for autonomous sailing.
+
+**Authors and Thanks:** Paul Miller, Matthew Hamlet, Colin Sauzé, Mark Neal, David Capper, Daniel Clark, Ashley Iles, Louis Taylor.
+
 **Status (2026-12-30): this is a design in progress. Nothing here has been printed, cast or tested. Have someone qualified check the design before you use it.**
 
 The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop v3 Autonomous Sailing open water Platform](https://www.printables.com/model/1989522-maximoop-v3-autonomous-sailing-open-water-platform) [3].
