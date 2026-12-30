@@ -12,7 +12,7 @@ Side views to scale. The dashed outlines are the reduced sails for strong wind.
 
 | File | Content |
 |---|---|
-| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 15 pages, A4: sails, spars, deck plan, performance, sheet travel, loads, sloop anchorages, mast foot, resins and trials. |
+| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 16 pages, A4: sails, spars, deck plan, performance, sheet travel, loads, sloop anchorages, mast foot, resins and trials. |
 | [`balanced_lug.png`](balanced_lug.png) | Side view of the lug. |
 | [`sloop.png`](sloop.png) | Side view of the sloop. |
 | [`sloop_deck_plan.png`](sloop_deck_plan.png) | Deck plan of the sloop, with numbered items. |
@@ -31,7 +31,7 @@ There are no CAD files for these rigs yet.
 | Sails to make | 1 | 2, plus a small jib |
 | Mast | Unstayed, rotating | Stayed, fixed |
 | Standing rigging | None | Forestay, 2 shrouds and a split backstay |
-| Actuators | 1 gearmotor at the mast | 2 multi-turn winch servos |
+| Actuators | 1 gearmotor at the mast | 1 multi-turn sail winch servo for both sheets |
 | Deck openings | Mast socket | Mast socket and 2 sheet exits |
 | Centre of effort, full sail | u 505, 739 above the DWL | u 501, 630 above the DWL |
 | Best use | Long passages | Lake trials and racing |
@@ -81,23 +81,26 @@ A main and a self-tacking jib on a mast held by a forestay, two shrouds and a sp
 | 3 | Jib pivot | 147 | 0 |
 | 4 | Small jib pivot | 194 | 0 |
 | 5 | Jib boom | 20–450 | 0 |
-| 6 | Jib sheet exit | 300 | 0 |
+| 6 | Jib sheet turning block | 447 | 0 |
 | 7 | Mast and partner | 480 | 0 |
 | 8 | Watertight bulkhead | 500 | ±168 |
 | 9 | Spreaders | 537 | ±113 |
 | 10 | Chainplates and shrouds | 560 | ±160 |
-| 11 | Main boom | 480–950 | 0 |
+| 11 | Main boom, sheeted at 330 | 480–950 | 0 |
 | 12 | Main hatch, 300 x 200 | 525–825 | ±100 |
 | 13 | Main sheet bridle | 850 | ±150 |
-| 14 | Main sheet exit | 850 | +150 |
-| 15 | Main sheet servo, proposed | ≈ 785 | ≈ +75 |
-| 16 | Split backstay | 565–1175 | 0 |
-| 17 | Rudder hatch, 120 x 120 | 990–1110 | ±60 |
-| 18 | Stern post | 1150 | 0 |
-| 19 | Backstay fittings | 1175 | ±120 |
-| 20 | Rudder axis | 1205 | 0 |
+| 14 | Main sheet exit | 850 | 0 |
+| 15 | Sail winch servo, below deck | 930 | 0 |
+| 16 | Return pulley, below deck | 535 | 0 |
+| 17 | Jib sheet exit | 512 | +25 |
+| 18 | Split backstay | 565–1175 | 0 |
+| 19 | Rudder hatch, 120 x 120 | 990–1110 | ±60 |
+| 20 | Aft watertight bulkhead | 1125 | ±147 |
+| 21 | Stern post | 1150 | 0 |
+| 22 | Backstay fittings | 1175 | ±120 |
+| 23 | Rudder axis | 1205 | 0 |
 
-Orange marks open points and purple is the main sheet. The solar panel is left out of the plan.
+Orange marks open points and the sheet loop, which is below deck. Purple is the sheets. The solar panel is left out of the plan.
 
 | Item | Value |
 |---|---|
@@ -105,8 +108,20 @@ Orange marks open points and purple is the main sheet. The solar panel is left o
 | Jib, luff / foot | 1000 / 380; small jib 800 / 320 |
 | Mast | Ø16 x 1 in 7075, or Ø16 carbon, 1350 above deck, raked 1.5° |
 | Booms | Main Ø10 x 470, jib Ø8 x 430 |
-| Sheet travel, 0–60° | Main 311, jib 117, small jib 73 |
-| Winch servos, Ø24 drum | Main at least 10 kg·cm and 4.1 turns; jib at least 15 kg·cm and 1.6 turns |
+| Sheet travel | 274 for both sheets, main from 5° to 60° |
+| Sail winch servo, Ø24 drum | At least 25 kg·cm and 3.6 turns |
+
+### Sheet loop
+
+One winch servo drives a closed loop on the centreline, below deck, as on radio-controlled yachts, with a return pulley and an elastic that keeps it tight. Each run of the loop carries a ring: the jib ring hauls in going aft and the main ring going forward. The sheeting points, 330 aft of the mast on the main boom and 300 aft of the pivot on the jib boom, are placed so that both sheets need the same travel.
+
+| Travel of the rings (mm) | 0 | 18 | 67 | 120 | 199 | 274 |
+|---|---|---|---|---|---|---|
+| Main boom angle | 5° | 10° | 20° | 30° | 45° | 60° |
+| Jib boom angle | 8° | 12° | 23° | 34° | 50° | 67° |
+| Small jib boom angle | 8° | 14° | 26° | 39° | 59° | 80° |
+
+Both sheets leave the hull close to the centreline, through sealed tubes at least 25 tall, so they stay clear of the water when the boat heels. The forward compartment is not pierced.
 
 Loads for sizing the fittings, estimated for a 20 m/s gust. The proof load is twice the gust load:
 
@@ -144,9 +159,11 @@ See [Resins](#resins) before you bond anything.
 **Open points**
 
 - The jib boom would hit a forestay fixed at the stem. The proposal is to land the forestay on the jib boom, at the jib tack.
-- The jib sheet exit goes through the sealed forward compartment.
+- The loop lines cross the middle of the main hatch. The return pulley hangs on a quick hook so they can be moved aside.
+- If the loop fails, control of both sails is lost.
+- With the aft bulkhead at u 1125, the central compartment is most of the interior. About 7 L of reserve buoyancy is needed aft.
 - The shrouds stop the main boom at about 62°, so the sail cannot be set square on a run.
-- The backstay has to be unhooked to lift the solar panel.
+- The solar panel needs an opening on the centreline for the main sheet exit, and the backstay has to be unhooked to lift it.
 - The masthead crane that holds the backstay is not designed yet.
 
 ## Mast foot, both rigs
