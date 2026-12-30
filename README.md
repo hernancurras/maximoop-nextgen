@@ -25,6 +25,9 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, open points and a table per part. |
 | [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan and sheet loop, anchorages, mast foot, resins, main data and open points. |
 | [`drawing plans/`](drawing%20plans/) | Construction drawings, rev 1.9: 26 sheets for the hull, the appendages and the three rigs, as an A3 PDF to scale and an A4 PDF. |
+| [`rudder drive/`](rudder%20drive/) | Stern hatch and three actuator modules for the rudder: comparison, torques, servos, tests and open points. |
+| [`weight and stability/`](weight%20and%20stability/) | Weight schedule, righting arm for the moulded and the printed hull, trim and flooding, with CSV files. |
+| [`design-decisions.md`](design-decisions.md) | The 16 design decisions, D1 to D16, with the reason for each one. |
 
 Inside each hull option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
 
@@ -35,7 +38,7 @@ The hull and fin shape. The source is [`maximoopv3-2.igs`](https://github.com/he
 | Item | Value |
 |---|---|
 | Length overall | 1190.3 mm |
-| Length waterline | 1088.0 mm |
+| Length waterline | ≈ 1093 mm |
 | Max beam | 355.6 mm (at u ≈ 683) |
 | Draft (fin tip) | 474.7 mm |
 | Displacement at DWL | ≈ 19.9 kg in sea water (computed) |
@@ -69,14 +72,14 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 - **Hull and fin:** two ways to build them, a [printed hull](Maximoop-nextgen-hull/printed-hull/) with glass outside or a printed [female mould](Maximoop-nextgen-hull/female-mould/).
 - **Ballast:** a 10.5 kg lead casting that forms the tip of the fin, joined with stainless studs.
 - **Rudder:** hung on the transom, balanced at 25 %, with no stock through the hull bottom.
-- **Rudder drive:** a 120 x 120 mm stern hatch whose lid carries the actuator, so different drives can be swapped.
+- **Rudder drive:** a 120 x 120 mm stern hatch whose lid carries the actuator, so [different drives](rudder%20drive/) can be swapped.
 - **Deck:** a 300 x 200 mm main hatch under a hinged solar panel.
 - **Watertight bulkheads** 500 mm aft of the stem head, with a closed mast box, and 1125 mm aft, behind the rudder hatch. The aft end also needs reserve buoyancy.
 - **Power:** 3S6P lithium-ion battery, 162 Wh, with solar charging. Low consumption is a rule for every design choice.
 
 ### Documentation
 
-**The print sets, the rigid wing CAD, the soft rig design and the construction drawings are here so far.** The rest is to be added.
+**Still to be added: the wing study, the updated electrical architecture and the solar study.**
 
 | Subject | Status |
 |---|---|
@@ -84,14 +87,14 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 | Rigid wing CAD (STEP), version without flap | [Here](rigid%20wing%20Sail/) |
 | Soft rig design, balanced lug and sloop (A4 document, no CAD yet) | [Here](soft%20Sail/) |
 | Construction drawings, rev 1.9 (A3 to scale, and A4): hull, appendages and the three rigs | [Here](drawing%20plans/) |
-| Design decisions log | Summary on the cover of the [drawings](drawing%20plans/); full log to be added |
+| Design decisions log | [Here](design-decisions.md) |
 | Lines plan, bulkheads and hydrostatics | On sheets A-02 to A-04 and A-08 of the [drawings](drawing%20plans/). First version, with bulkhead templates, in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
 | Wing study | To be added |
-| Rudder, actuator and servo studies | Drawing and servo table on sheet A-06 of the [drawings](drawing%20plans/). First version of the rudder in the reference repository |
-| Weight schedule, ballast and stability | Summary on sheets A-05 and A-08 of the [drawings](drawing%20plans/); full study to be added |
+| Rudder, actuator and servo studies | [Here](rudder%20drive/). Rudder drawing on sheet A-06 of the [drawings](drawing%20plans/) |
+| Weight schedule and stability | [Here](weight%20and%20stability/). Ballast table on sheet A-05 of the [drawings](drawing%20plans/) |
 | Electrical architecture and solar array | First version in [`diagrams/`](https://github.com/hernancurras/maximoop/tree/main/diagrams) of the reference repository |
 
-Where the two repositories differ, this one is newer. For example, the reference repository shows the rudder with 28 % balance, and here it is 25 %.
+Where the two repositories differ, this one is newer. For example, the reference repository shows the rudder with 28 % balance, and here it is 25 %. It also gives 1088.0 mm for the length on the waterline. The drawings here, measured on the same surface, give about 1093 mm.
 
 ## Credits
 
