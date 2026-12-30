@@ -23,7 +23,7 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`Maximoop-nextgen-hull/female-mould/`](Maximoop-nextgen-hull/female-mould/) | Printed female mould for laminating the hull and fin: STL files, build order and a table per piece. |
 | [`Maximoop-nextgen-hull/generator/`](Maximoop-nextgen-hull/generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, open points and a table per part. |
-| [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan, main data and open points. |
+| [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan, anchorages, mast foot, resins, main data and open points. |
 
 Inside each hull option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
 
