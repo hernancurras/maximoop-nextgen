@@ -20,7 +20,7 @@ Most of the reports come from posts on the Microtransat mailing list, 2022 to 20
 - The 0.3 m² wing tried on a MaxiMOOP by the U.S. Naval Academy [1] had a cambered section, symmetric about mid-chord, and no tail. It supports the size of our wing, not its section or the way it is trimmed.
 - Reports on symmetric wings are mixed. One builder got almost no drive and went back to cloth. Another boat reached Ireland from North America in 2019 with one, which also had a flap: heavy, but it worked. A third sailed a free wing with a tail on a lake: it worked, but it was complicated and rather heavy.
 
-**Options:** keep the wing as it is, add the flap planned for later, or build the [asymmetric wing](asymmetric%20wing/) with the cambered section, now drawn as a candidate fourth rig.
+**Options:** keep the wing as it is, add the flap planned for later, or build the [asymmetric wing](asymmetric%20wing/) with the cambered section, now drawn in two versions as a candidate fourth rig.
 
 **What would settle it:** sail the wing and the [balanced lug](soft%20Sail/#balanced-lug) on the same mast foot, on the same day, in 4–8 m/s of wind, and compare the speed made good upwind and across the wind.
 

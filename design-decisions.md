@@ -57,7 +57,7 @@ Every load has to justify its consumption, and whatever is not needed to navigat
 
 - **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m², of another section and without a tail, was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017).
 - **Version to build:** tail only. A flap of 30 % linked to the tail would add about 5–20 % to the average speed towards a target in the prediction model, most in light wind. It stays as a later version, and the ribs carry its hinge line.
-- **Alternatives kept:** the two [soft rigs](soft%20Sail/), on the same mast position. The [asymmetric wing](asymmetric%20wing/) of Prof. Paul H. Miller, USNA, is a candidate that is not decided.
+- **Alternatives kept:** the two [soft rigs](soft%20Sail/), on the same mast position. The [asymmetric wing](asymmetric%20wing/) of Prof. Paul H. Miller, USNA, is a candidate that is not decided. It has two versions, V3.2 and v4.
 - **Open:** power and signal across the rotating joint. A slip ring is drawn. The evidence for a symmetric section is [P1](open-points.md#p1-evidence-for-the-symmetric-wing).
 
 CAD in [`rigid wing Sail/`](rigid%20wing%20Sail/), with the [computed performance](rigid%20wing%20Sail/performance.md) and the [build notes](rigid%20wing%20Sail/build-notes.md).
