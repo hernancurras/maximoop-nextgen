@@ -1,14 +1,44 @@
 # MaxiMOOP next generation
 
-A 1.19 m autonomous sailing boat **based on the MaxiMOOP V3**. It keeps the V3 hull and fin shape, and adds new rigs, new construction details and the documentation of the design work done after the V3.
+This repository contains the next generation of the [MaxiMOOP](https://www.sailbot.org/maximoop/) autonomous sailing platform. It is a 1.19 m boat **based on the MaxiMOOP V3**: it keeps the V3 hull and fin shape, and adds new rigs, new construction details and the documentation of the design work done after the V3.
+
+The original designs, plans and electrical diagrams of the V3 are in the reference repository, [hernancurras/maximoop](https://github.com/hernancurras/maximoop). If you have any problem or suggestion on the design please file an issue.
 
 **Status (2026-12-30): this is a design in progress. Nothing here has been printed, cast or tested. Have someone qualified check the design before you use it.**
 
+The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop v3 Autonomous Sailing open water Platform](https://www.printables.com/model/1989522-maximoop-v3-autonomous-sailing-open-water-platform) [3].
+
+## Repository layout
+
+| Folder | Content |
+|---|---|
+| [`printed-hull/`](printed-hull/) | Printed hull and fin with glass outside: STL files, build order and a table per piece. |
+| [`female-mould/`](female-mould/) | Printed female mould for laminating the hull and fin: STL files, build order and a table per piece. |
+| [`generator/`](generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
+
+Inside each option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
+
 ## What comes from the V3
 
-The hull and fin shape: 1190 mm long, 356 mm maximum beam, 475 mm draft, flat deck. The source is the V3 surface model, `maximoopv3-2.igs`.
+The hull and fin shape. The source is [`maximoopv3-2.igs`](https://github.com/hernancurras/maximoop/blob/main/original-designs/maximoopv3-2.igs), in the reference repository.
 
-## What is new
+| Item | Value |
+|---|---|
+| Length overall | 1190.3 mm |
+| Length waterline | 1088.0 mm |
+| Max beam | 355.6 mm (at u ≈ 683) |
+| Draft (fin tip) | 474.7 mm |
+| Displacement at DWL | ≈ 19.9 kg in sea water (computed) |
+
+### Coordinate convention
+
+The same as in the reference repository, in mm:
+
+- **u** = distance aft of the stem head.
+- **z** = height above the design waterline (DWL). The DWL is the lower edge of the transom.
+- **y** = half-breadth from the centreline.
+
+## What is new after the V3
 
 ### Rigs
 
@@ -30,16 +60,20 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 
 ### Documentation
 
-Work done after the V3, to be added to this repository. **Only the print sets are here so far.**
+**Only the print sets are here so far.** The rest is to be added.
 
-- [x] Print sets for the hull, fin and female mould, with build notes
-- [ ] Design decisions log
-- [ ] Lines plan, bulkhead templates and hydrostatics
-- [ ] Construction drawings, A3
-- [ ] Wing and soft rig studies and drawings
-- [ ] Rudder, actuator and servo studies
-- [ ] Weight schedule, ballast and stability
-- [ ] Electrical architecture and solar array
+| Subject | Status |
+|---|---|
+| Print sets for the hull, fin and female mould, with build notes | Here |
+| Design decisions log | To be added |
+| Lines plan, bulkhead templates and hydrostatics | First version in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
+| Construction drawings, A3 | To be added |
+| Wing and soft rig studies and drawings | To be added |
+| Rudder, actuator and servo studies | First version of the rudder in the reference repository |
+| Weight schedule, ballast and stability | To be added |
+| Electrical architecture and solar array | First version in [`diagrams/`](https://github.com/hernancurras/maximoop/tree/main/diagrams) of the reference repository |
+
+Where the two repositories differ, this one is newer. For example, the reference repository shows the rudder with 28 % balance, and here it is 25 %.
 
 ## Building the hull and fin
 
@@ -67,18 +101,17 @@ The floors are **not** interchangeable: use `fin_floor_hull` with the printed hu
 
 > **Lead:** never pour molten lead into or against a printed part, or into a damp mould. Trapped water can throw molten metal out. Lead fume and dust are toxic. Read the casting section in either folder first.
 
-## Files
+## Credits
 
-- `printed-hull/` and `female-mould/`: a README with the build order and a table per piece, and the STL files sorted by printer.
-- `large_printer_300x300x250/` and `small_printer_200x200x200/`: the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side.
-- `generator/`: the scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface.
+MaxiMOOP is a joint design effort between Prof. Paul Miller, from the U.S. Naval Academy, and Aberystwyth University, specifically for autonomous sailing. The authors of the MaxiMOOP paper [1] are Paul Miller, Matthew Hamlet, Colin Sauzé, Mark Neal, David Capper, Daniel Clark, Ashley Iles and Louis Taylor.
 
-PETG is the intended material. PLA softens near 55 °C.
+## License
 
-## Coordinates
+MIT, with the same notice as the reference repository. See [`LICENSE`](LICENSE).
 
-`u` is the distance aft of the stem head and `z` the height above the design waterline, both in mm.
+## References
 
-## Source and credit
-
-The hull and fin geometry comes from `maximoopv3-2.igs`, in [hernancurras/maximoop](https://github.com/hernancurras/maximoop). MaxiMOOP: Prof. Paul Miller, U.S. Naval Academy, and Aberystwyth University.
+1. P. Miller, M. Hamlet, C. Sauzé, M. Neal, D. Capper, D. Clark, A. Iles, L. Taylor, "MaxiMOOP: A Multi-Role, Low Cost and Small Sailing Robot Platform", in *Robotic Sailing 2014: Proceedings of the 7th International Robotic Sailing Conference* (IRSC 2014), Galway, Ireland, 2014. https://www.sailbot.org/wp-content/uploads/2017/06/irsc2014-maximoop.pdf
+2. MaxiMOOP reference designs, plans and diagrams: https://github.com/hernancurras/maximoop
+3. MaxiMOOP V3 remixed for 3D printers, with the mould, Printables: https://www.printables.com/model/1989522-maximoop-v3-autonomous-sailing-open-water-platform
+4. MaxiMOOP hull family (print-ready STL files and editable STEP files), Printables: https://www.printables.com/model/1305302-maximoop-autonomous-sailing-open-water-platform
