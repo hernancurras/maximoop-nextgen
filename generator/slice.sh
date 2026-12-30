@@ -1,0 +1,8 @@
+# $1 set $2 tag $3 nozzle $4 layer $5 width $6 perims $7 volspeed $8 brim $9 temp ${10} glob
+cd /home/claude/v4/$1; mkdir -p gc/$2
+for f in print/${10}.stl; do n=$(basename $f .stl); if [[ $n == mould_transom* ]]; then B=200;H=200; else B=300;H=250; fi
+I=15; FP=grid; [[ $n == fin_lead_pattern ]] && I=10; [[ $n == fin_floor* || $n == stud_template ]] && I=100
+[[ $I == 100 ]] && FP=rectilinear
+prusa-slicer --export-gcode --nozzle-diameter $3 --layer-height $4 --first-layer-height $4 --extrusion-width $5 --external-perimeter-extrusion-width $5 --perimeter-extrusion-width $5 --first-layer-extrusion-width $5 --perimeters $6 --thin-walls --top-solid-layers 4 --bottom-solid-layers 4 --fill-density $I% --fill-pattern $FP --gcode-flavor klipper --machine-limits-usage ignore --bed-shape 0x0,${B}x0,${B}x${B},0x${B} --max-print-height $H --center $((B/2)),$((B/2)) --filament-type PETG --filament-density 1.27 --filament-diameter 1.75 --temperature $9 --bed-temperature 80 --perimeter-speed 150 --external-perimeter-speed 100 --small-perimeter-speed 60 --infill-speed 200 --solid-infill-speed 180 --top-solid-infill-speed 100 --gap-fill-speed 80 --bridge-speed 40 --travel-speed 300 --first-layer-speed 40 --default-acceleration 4000 --filament-max-volumetric-speed $7 --brim-width $8 --skirts 0 --slowdown-below-layer-time 8 --fan-below-layer-time 20 -o gc/$2/$n.gcode $f >gc/$2/$n.log 2>&1 || echo FAIL $n
+echo $2 $n $(grep -E "estimated printing time \(normal|total filament used \[g\]" gc/$2/$n.gcode | sed 's/.*= //') "$(grep -iE 'warn|support|outside|stab|bridg|float' gc/$2/$n.log | head -3 | tr '\n' ' ')"
+done
