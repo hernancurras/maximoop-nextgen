@@ -24,7 +24,8 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`Maximoop-nextgen-hull/generator/`](Maximoop-nextgen-hull/generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, computed performance, build notes and open points. |
 | [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan and sheet loop, anchorages, mast foot, resins, main data and open points. |
-| [`drawing plans/`](drawing%20plans/) | Construction drawings, rev 1.9: 26 sheets for the hull, the appendages and the three rigs, as an A3 PDF to scale and an A4 PDF. |
+| [`asymmetric wing/`](asymmetric%20wing/) | Crescent-section rigid wing designed by Prof. Paul H. Miller, USNA, adapted to this boat: nine A3 construction drawings, 1:1 templates as DXF, loads and open points. |
+| [`drawing plans/`](drawing%20plans/) | Construction drawings, rev 1.9: 26 sheets for the hull, the appendages and the first three rigs, as an A3 PDF to scale and an A4 PDF. |
 | [`rudder drive/`](rudder%20drive/) | Stern hatch and three actuator modules for the rudder: comparison, torques, servos, tests and open points. |
 | [`weight and stability/`](weight%20and%20stability/) | Weight schedule, righting arm for the moulded and the printed hull, trim and flooding, and the hull tables as CSV files. |
 | [`solar power/`](solar%20power/) | The solar panel: why 36 small cells, a 10 W panel for trials, shade, energy and charge controllers. |
@@ -63,6 +64,10 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 - **[Balanced lug](soft%20Sail/#balanced-lug)**, 0.45 m²: one battened sail on an unstayed rotating mast, the simplest to build and the soft rig recommended for long passages.
 - **[Sloop](soft%20Sail/#sloop)**, 0.49 m²: main and self-tacking jib on a mast with shrouds and a split backstay, for lake trials and racing.
 
+A fourth rig is a candidate, on the same mast position:
+
+- **[Asymmetric wing](asymmetric%20wing/)**, 0.29 m², designed by Prof. Paul H. Miller, U.S. Naval Academy: a rigid wing with a crescent-shaped section and no tail, turned by an actuator at the mast. The construction drawings are here; the drive is not designed yet.
+
 <p align="center"><a href="rigid%20wing%20Sail/"><img src="rigid%20wing%20Sail/rigid_wing_v2.png" alt="Rigid wing v2: ribs, balsa nose and foam upper wing, with the tail aft and the lead counterweight forward" width="420"></a></p>
 <p align="center"><em>The rigid wing v2, rendered from the CAD. The outer glass skin is not shown.</em></p>
 
@@ -88,7 +93,8 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 | Print sets for the hull, fin and female mould, with build notes | Here |
 | Rigid wing CAD (STEP), version without flap | [Here](rigid%20wing%20Sail/) |
 | Soft rig design, balanced lug and sloop (A4 document, no CAD yet) | [Here](soft%20Sail/) |
-| Construction drawings, rev 1.9 (A3 to scale, and A4): hull, appendages and the three rigs | [Here](drawing%20plans/) |
+| Construction drawings, rev 1.9 (A3 to scale, and A4): hull, appendages and the first three rigs | [Here](drawing%20plans/) |
+| Asymmetric wing: construction drawings (A3) and 1:1 templates (DXF) | [Here](asymmetric%20wing/) |
 | Design decisions log | [Here](design-decisions.md) |
 | Lines plan, bulkheads and hydrostatics | On sheets A-02 to A-04 and A-08 of the [drawings](drawing%20plans/), and as [CSV files](weight%20and%20stability/#hull-data). First version, with bulkhead templates, in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
 | Wing study | [Computed performance](rigid%20wing%20Sail/performance.md) and [build notes](rigid%20wing%20Sail/build-notes.md) |
@@ -103,6 +109,8 @@ Where the two repositories differ, this one is newer. For example, the reference
 
 MaxiMOOP is a joint design effort between Prof. Paul Miller, from the U.S. Naval Academy, and Aberystwyth University, specifically for autonomous sailing. The authors of the MaxiMOOP paper [1] are Paul Miller, Matthew Hamlet, Colin Sauzé, Mark Neal, David Capper, Daniel Clark, Ashley Iles and Louis Taylor.
 
+The [asymmetric wing](asymmetric%20wing/) is the design of Prof. Paul H. Miller, U.S. Naval Academy. The concept was published with C. Judge, D. Sewell and S. Williamson [5].
+
 ## License
 
 MIT, with the same notice as the reference repository. See [`LICENSE`](LICENSE).
@@ -113,3 +121,4 @@ MIT, with the same notice as the reference repository. See [`LICENSE`](LICENSE).
 2. MaxiMOOP reference designs, plans and diagrams: https://github.com/hernancurras/maximoop
 3. MaxiMOOP V3 remixed for 3D printers, with the mould, Printables: https://www.printables.com/model/1989522-maximoop-v3-autonomous-sailing-open-water-platform
 4. MaxiMOOP hull family (print-ready STL files and editable STEP files), Printables: https://www.printables.com/model/1305302-maximoop-autonomous-sailing-open-water-platform
+5. P. Miller, C. Judge, D. Sewell, S. Williamson, "An Alternative Wing Sail Concept for Small Autonomous Sailing Craft", in *Robotic Sailing 2017: Proceedings of the 10th International Robotic Sailing Conference*, Springer, 2018. https://doi.org/10.1007/978-3-319-72739-4_1

@@ -1,6 +1,6 @@
 # MaxiMOOP V3: construction drawings (rev 1.9, 2026-12-30)
 
-The full set of construction drawings, 26 sheets in two parts: A, hull and appendages; B, the three rigs.
+The full set of construction drawings, 26 sheets in two parts: A, hull and appendages; B, the first three rigs. The [asymmetric wing](../asymmetric%20wing/), a candidate fourth rig, has its own set of nine sheets, C-01 to C-08.
 
 | File | How to print |
 |---|---|
