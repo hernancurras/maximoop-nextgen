@@ -4,12 +4,17 @@ CAD of the first-choice rig: a wing that turns freely on a short fixed stub and 
 
 **Nothing here has been built, tested or simulated. Have someone qualified check the design before you use it.**
 
+<p align="center"><img src="rigid_wing_v2.png" alt="Rigid wing v2: ribs, balsa nose and foam upper wing, with the tail aft and the lead counterweight forward" width="520"></p>
+
+The outer glass skin is not shown. Wood and balsa in tan, G10 in green, foam in grey, tip cap and tail blade in orange, tubes and counterweight in dark grey.
+
 ## Files
 
 | File | Content |
 |---|---|
 | [`rigid_wing_v2_assembly.step`](rigid_wing_v2_assembly.step) | The whole wing, 59 named and coloured parts. |
 | [`parts/`](parts/) | One STEP file per part, each already in its assembled position. |
+| [`rigid_wing_v2.png`](rigid_wing_v2.png) | The picture above, rendered from the CAD. |
 | [`wing_outer_surface_reference.step`](wing_outer_surface_reference.step) | The outer surface as one solid, for reference. Not a part. |
 
 All 59 parts are closed, valid solids, and a clash check found no part running into another. Cap strips and leading-edge skin touch the ribs by less than 0.1 mm.

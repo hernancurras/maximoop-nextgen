@@ -49,6 +49,9 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 - **Balanced lug**, 0.45 m²: one battened sail on an unstayed rotating mast, the simplest to build.
 - **Sport sloop**, 0.49 m²: main and self-tacking jib on a stayed mast.
 
+<p align="center"><a href="rigid%20wing%20Sail/"><img src="rigid%20wing%20Sail/rigid_wing_v2.png" alt="Rigid wing v2: ribs, balsa nose and foam upper wing, with the tail aft and the lead counterweight forward" width="420"></a></p>
+<p align="center"><em>The rigid wing v2, rendered from the CAD. The outer glass skin is not shown.</em></p>
+
 ### Construction details
 
 - **Hull and fin:** two ways to build them, a [printed hull](Maximoop-nextgen-hull/printed-hull/) with glass outside or a printed [female mould](Maximoop-nextgen-hull/female-mould/).
