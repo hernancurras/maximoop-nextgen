@@ -1,5 +1,5 @@
 # $1 set $2 tag $3 nozzle $4 layer $5 width $6 perims $7 volspeed $8 brim $9 temp ${10} glob
-cd /home/claude/v4/$1; mkdir -p gc/$2
+cd work/v4/$1; mkdir -p gc/$2
 for f in print/${10}.stl; do n=$(basename $f .stl); if [[ $n == mould_transom* ]]; then B=200;H=200; else B=300;H=250; fi
 I=15; FP=grid; [[ $n == fin_lead_pattern ]] && I=10; [[ $n == fin_floor* || $n == stud_template ]] && I=100
 [[ $I == 100 ]] && FP=rectilinear
