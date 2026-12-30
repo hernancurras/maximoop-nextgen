@@ -14,6 +14,9 @@ The outer glass skin is not shown. Wood and balsa in tan, G10 in green, foam in 
 |---|---|
 | [`rigid_wing_v2_assembly.step`](rigid_wing_v2_assembly.step) | The whole wing, 59 named and coloured parts. |
 | [`parts/`](parts/) | One STEP file per part, each already in its assembled position. |
+| [`performance.md`](performance.md) | Computed speeds, comparison with other rigs, and the method. |
+| [`build-notes.md`](build-notes.md) | Build notes and the checks before the first sail. |
+| [`polar_tail_only.csv`](polar_tail_only.csv), [`.png`](polar_tail_only.png) | The computed polar, as data and as a plot. |
 | [`rigid_wing_v2.png`](rigid_wing_v2.png) | The picture above, rendered from the CAD. |
 | [`wing_outer_surface_reference.step`](wing_outer_surface_reference.step) | The outer surface as one solid, for reference. Not a part. |
 
