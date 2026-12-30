@@ -89,6 +89,6 @@ The sections were measured on the surfaces of the model. They match its own temp
 
 Wing design: **Prof. Paul H. Miller, U.S. Naval Academy (USNA)**, with C. Judge, D. Sewell and S. Williamson for the 2017 study.
 
-This folder is under the same MIT license as the rest of the repository. See [`LICENSE`](../LICENSE).
+**License: MIT**, the same as the rest of the repository. See [`LICENSE`](../LICENSE). Prof. Miller shared the wing model for this project. The MIT license is assumed for its shape, and his express confirmation is pending.
 
 1. P. Miller, C. Judge, D. Sewell, S. Williamson, "An Alternative Wing Sail Concept for Small Autonomous Sailing Craft", in *Robotic Sailing 2017: Proceedings of the 10th International Robotic Sailing Conference*, Springer, 2018. https://doi.org/10.1007/978-3-319-72739-4_1
