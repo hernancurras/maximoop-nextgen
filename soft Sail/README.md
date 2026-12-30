@@ -12,10 +12,11 @@ Side views to scale. The dashed outlines are the reduced sails for strong wind.
 
 | File | Content |
 |---|---|
-| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 12 pages, A4: sails, spars, deck plan, performance, sheet travel, loads and trials. |
+| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 14 pages, A4: sails, spars, deck plan, performance, sheet travel, loads, sloop anchorages and trials. |
 | [`balanced_lug.png`](balanced_lug.png) | Side view of the lug. |
 | [`sloop.png`](sloop.png) | Side view of the sloop. |
 | [`sloop_deck_plan.png`](sloop_deck_plan.png) | Deck plan of the sloop, with numbered items. |
+| [`sloop_anchorages.png`](sloop_anchorages.png) | Sections of the four sloop anchorages. |
 
 There are no CAD files for these rigs yet.
 
@@ -116,7 +117,26 @@ Loads for sizing the fittings, estimated for a 20 m/s gust. The proof load is tw
 | Whole backstay | 110 | 220 |
 | Each backstay fitting | 60 | 120 |
 
-**The deck is 3 mm plywood and cannot take these loads alone.** Pass them to the hull with backing plates or laminated knees.
+**The deck is 3 mm plywood and cannot take these loads alone.** They go to the hull through the anchorages below.
+
+### Anchorages in a laminated glass hull
+
+These details are for a hull laminated in fibreglass, for example in the [female mould](../Maximoop-nextgen-hull/female-mould/), not for the [printed hull](../Maximoop-nextgen-hull/printed-hull/). They assume 800 g/m² of glass in epoxy, about 1.2 mm thick, and a deck of 3 mm plywood with 200 g/m² on each face.
+
+<p align="center"><img src="sloop_anchorages.png" alt="Sections of the shroud chainplate, jib pivots, main sheet bridle and backstay fitting" width="800"></p>
+
+Every anchorage is bonded to the inside of the hull, so the rig loads do not depend on the hull-to-deck joint.
+
+| Detail | Quantity | Parts |
+|---|---|---|
+| A. Shroud chainplate | 2 | G10 knee 4 thick, 316 strap 12 x 1.5, 2 bolts M4 A4, tabs of 2 x 200 g/m² on each face with 25 of overlap |
+| B. Jib pivots | 1 doubler | 6 mm birch ply across the full beam, u 125–215, 2 studs M5 A4 with washers |
+| C. Main sheet bridle | 2 | 6 mm birch ply doubler 60 x 45, 316 padeye, 2 bolts M4 A4 |
+| D. Backstay fitting | 2 | 6 mm birch ply doubler, G10 knee 3 thick tabbed to the transom, 316 padeye, 2 bolts M4 A4 |
+
+Add a local patch of 2 x 200 g/m², 150 long and 120 high, to the hull behind each chainplate knee. The anchorages add about 0.3 kg in all.
+
+**Bond the knees and doublers to the hull before the deck goes on**: the forward compartment has no hatch, so it cannot be reached later. Seal every hole and slot in the deck with epoxy. The PDF gives the full build order and the stresses.
 
 **Open points**
 
@@ -124,4 +144,5 @@ Loads for sizing the fittings, estimated for a 20 m/s gust. The proof load is tw
 - The jib sheet exit goes through the sealed forward compartment.
 - The shrouds stop the main boom at about 62°, so the sail cannot be set square on a run.
 - The backstay has to be unhooked to lift the solar panel.
-- The fittings are not designed in detail yet.
+- The masthead crane that holds the backstay is not designed yet.
+- The mast pushes down with about 750 N in a 20 m/s gust. The floor of the mast box has not been checked for that load.
