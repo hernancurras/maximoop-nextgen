@@ -1,8 +1,49 @@
 # MaxiMOOP next generation
 
-Print-ready parts for the MaxiMOOP V3, a 1.19 m autonomous sailing boat. There are two ways to build the same hull and fin, and both end in the same cast lead tip.
+A 1.19 m autonomous sailing boat **based on the MaxiMOOP V3**. It keeps the V3 hull and fin shape, and adds new rigs, new construction details and the documentation of the design work done after the V3.
 
-**Status (2026-12-30): nothing here has been printed, cast or tested. Have someone qualified check the design before you use it.**
+**Status (2026-12-30): this is a design in progress. Nothing here has been printed, cast or tested. Have someone qualified check the design before you use it.**
+
+## What comes from the V3
+
+The hull and fin shape: 1190 mm long, 356 mm maximum beam, 475 mm draft, flat deck. The source is the V3 surface model, `maximoopv3-2.igs`.
+
+## What is new
+
+### Rigs
+
+Three rigs have been designed around one mast position, 480 mm aft of the stem head:
+
+- **Free-rotating rigid wing with a tail**, the first choice. It trims itself, so the actuator moves only the tail, and it swings into the wind if the actuator fails. A version with a flap is planned for later.
+- **Balanced lug**, 0.45 m²: one battened sail on an unstayed rotating mast, the simplest to build.
+- **Sport sloop**, 0.49 m²: main and self-tacking jib on a stayed mast.
+
+### Construction details
+
+- **Hull and fin:** two ways to build them, a [printed hull](printed-hull/) with glass outside or a printed [female mould](female-mould/).
+- **Ballast:** a 10.5 kg lead casting that forms the tip of the fin, joined with stainless studs.
+- **Rudder:** hung on the transom, balanced at 25 %, with no stock through the hull bottom.
+- **Rudder drive:** a 120 x 120 mm stern hatch whose lid carries the actuator, so different drives can be swapped.
+- **Deck:** a 300 x 200 mm main hatch under a hinged solar panel.
+- **Watertight bulkhead** 500 mm aft of the stem head, with a closed mast box. How to protect the aft compartment is still open.
+- **Power:** 3S6P lithium-ion battery, 162 Wh, with solar charging. Low consumption is a rule for every design choice.
+
+### Documentation
+
+Work done after the V3, to be added to this repository. **Only the print sets are here so far.**
+
+- [x] Print sets for the hull, fin and female mould, with build notes
+- [ ] Design decisions log
+- [ ] Lines plan, bulkhead templates and hydrostatics
+- [ ] Construction drawings, A3
+- [ ] Wing and soft rig studies and drawings
+- [ ] Rudder, actuator and servo studies
+- [ ] Weight schedule, ballast and stability
+- [ ] Electrical architecture and solar array
+
+## Building the hull and fin
+
+Both options give the same hull and fin, and both end in the same cast lead tip.
 
 | | [Printed hull](printed-hull/) | [Female mould](female-mould/) |
 |---|---|---|
@@ -18,7 +59,7 @@ Print-ready parts for the MaxiMOOP V3, a 1.19 m autonomous sailing boat. There a
 
 All figures are estimates. Print times come from PrusaSlicer with assumed speeds and leave out the two casting tools (about 6 h, printed once).
 
-## Lead tip, the same in both
+### Lead tip, the same in both
 
 The bottom of the fin is one 10.5 kg lead casting with three M8 stainless studs. A solid printed floor is bolted to it, and the block is then bonded up into the fin and glassed over. Each folder holds the casting pattern and the stud template, which are identical.
 
@@ -40,4 +81,4 @@ PETG is the intended material. PLA softens near 55 °C.
 
 ## Source and credit
 
-The geometry comes from `maximoopv3-2.igs`, in [hernancurras/maximoop](https://github.com/hernancurras/maximoop). MaxiMOOP: Prof. Paul Miller, U.S. Naval Academy, and Aberystwyth University.
+The hull and fin geometry comes from `maximoopv3-2.igs`, in [hernancurras/maximoop](https://github.com/hernancurras/maximoop). MaxiMOOP: Prof. Paul Miller, U.S. Naval Academy, and Aberystwyth University.
