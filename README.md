@@ -75,32 +75,6 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 
 Where the two repositories differ, this one is newer. For example, the reference repository shows the rudder with 28 % balance, and here it is 25 %.
 
-## Building the hull and fin
-
-Both options give the same hull and fin, and both end in the same cast lead tip.
-
-| | [Printed hull](printed-hull/) | [Female mould](female-mould/) |
-|---|---|---|
-| Idea | The print stays in the boat and is glassed on the outside | Glass is laid inside a printed mould, in two halves |
-| Surface | 1.2 mm inside the design surface, to leave room for the glass | Exactly on the design surface |
-| Pieces | 13 boat parts | 16 mould parts and 1 boat part |
-| Print time, PETG, 0.6 mm nozzle | 66 h | 99 h |
-| Print time, PETG, 0.4 mm nozzle | 120 h | 167 h |
-| Filament | 3.5 kg, stays in the boat | 5.5 kg, 0.3 kg stays in the boat |
-| Boat weight | 22.5 kg | 19.5 kg |
-| Metacentric height (GM) | 150 mm | 162 mm |
-| Second hull | Print everything again | Laminate again, if the mould survives |
-
-All figures are estimates. Print times come from PrusaSlicer with assumed speeds and leave out the two casting tools (about 6 h, printed once).
-
-### Lead tip, the same in both
-
-The bottom of the fin is one 10.5 kg lead casting with three M8 stainless studs. A solid printed floor is bolted to it, and the block is then bonded up into the fin and glassed over. Each folder holds the casting pattern and the stud template, which are identical.
-
-The floors are **not** interchangeable: use `fin_floor_hull` with the printed hull and `fin_floor_mould` with the female mould.
-
-> **Lead:** never pour molten lead into or against a printed part, or into a damp mould. Trapped water can throw molten metal out. Lead fume and dust are toxic. Read the casting section in either folder first.
-
 ## Credits
 
 MaxiMOOP is a joint design effort between Prof. Paul Miller, from the U.S. Naval Academy, and Aberystwyth University, specifically for autonomous sailing. The authors of the MaxiMOOP paper [1] are Paul Miller, Matthew Hamlet, Colin Sauzé, Mark Neal, David Capper, Daniel Clark, Ashley Iles and Louis Taylor.
