@@ -24,6 +24,7 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`Maximoop-nextgen-hull/generator/`](Maximoop-nextgen-hull/generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, open points and a table per part. |
 | [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan and sheet loop, anchorages, mast foot, resins, main data and open points. |
+| [`drawing plans/`](drawing%20plans/) | Construction drawings, rev 1.9: 26 sheets for the hull, the appendages and the three rigs, as an A3 PDF to scale and an A4 PDF. |
 
 Inside each hull option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
 
@@ -75,19 +76,19 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 
 ### Documentation
 
-**Only the print sets, the rigid wing CAD and the soft rig design are here so far.** The rest is to be added.
+**The print sets, the rigid wing CAD, the soft rig design and the construction drawings are here so far.** The rest is to be added.
 
 | Subject | Status |
 |---|---|
 | Print sets for the hull, fin and female mould, with build notes | Here |
 | Rigid wing CAD (STEP), version without flap | [Here](rigid%20wing%20Sail/) |
 | Soft rig design, balanced lug and sloop (A4 document, no CAD yet) | [Here](soft%20Sail/) |
-| Design decisions log | To be added |
-| Lines plan, bulkhead templates and hydrostatics | First version in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
-| Construction drawings, A3 | To be added |
-| Wing study and drawings, soft rig construction drawings | To be added |
-| Rudder, actuator and servo studies | First version of the rudder in the reference repository |
-| Weight schedule, ballast and stability | To be added |
+| Construction drawings, rev 1.9 (A3 to scale, and A4): hull, appendages and the three rigs | [Here](drawing%20plans/) |
+| Design decisions log | Summary on the cover of the [drawings](drawing%20plans/); full log to be added |
+| Lines plan, bulkheads and hydrostatics | On sheets A-02 to A-04 and A-08 of the [drawings](drawing%20plans/). First version, with bulkhead templates, in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
+| Wing study | To be added |
+| Rudder, actuator and servo studies | Drawing and servo table on sheet A-06 of the [drawings](drawing%20plans/). First version of the rudder in the reference repository |
+| Weight schedule, ballast and stability | Summary on sheets A-05 and A-08 of the [drawings](drawing%20plans/); full study to be added |
 | Electrical architecture and solar array | First version in [`diagrams/`](https://github.com/hernancurras/maximoop/tree/main/diagrams) of the reference repository |
 
 Where the two repositories differ, this one is newer. For example, the reference repository shows the rudder with 28 % balance, and here it is 25 %.
