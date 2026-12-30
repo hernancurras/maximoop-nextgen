@@ -55,12 +55,12 @@ Every load has to justify its consumption, and whatever is not needed to navigat
 
 ## D4. First-choice rig: free-rotating wing with a tail
 
-- **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m² was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017).
-- **Version to build:** tail only. A flap of 30 % linked to the tail would add about 5–15 % to the average speed towards a target in the prediction model, most in light wind. It stays as a later version, and the ribs carry its hinge line.
+- **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m², of another section and without a tail, was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017).
+- **Version to build:** tail only. A flap of 30 % linked to the tail would add about 5–20 % to the average speed towards a target in the prediction model, most in light wind. It stays as a later version, and the ribs carry its hinge line.
 - **Alternatives kept:** the two [soft rigs](soft%20Sail/), on the same mast position.
 - **Open:** power and signal across the rotating joint. A slip ring is drawn.
 
-CAD in [`rigid wing Sail/`](rigid%20wing%20Sail/).
+CAD in [`rigid wing Sail/`](rigid%20wing%20Sail/), with the [computed performance](rigid%20wing%20Sail/performance.md) and the [build notes](rigid%20wing%20Sail/build-notes.md).
 
 ## D5. Main hatch under a hinged solar panel
 
@@ -84,9 +84,11 @@ All the rigs use the same foot, on the centreline at u 480.
 36 cells of 62 x 62 in one series string, on a panel of 640 x 269 at u 510–1150: about 27 Wp and 19 V.
 
 - **Why small cells:** the total power hardly changes with the size of the cell, but the voltage does. Ten whole cells of 125 mm give 5.7 V. With 36 small ones the panel stays near 17 V when it is hot, above the 12.6 V of the full battery, so an ordinary step-down MPPT works.
-- **Shade:** the wing sweeps over the forward third of the panel, and one shaded cell limits the whole string. It needs bypass diodes every two or three cells.
+- **Shade:** the wing sweeps over the first four of the nine rows of cells, and one shaded cell limits the whole string. It needs bypass diodes every two or three cells.
 - **Controller:** a CN3722 module for lake trials and a Genasun GV-5 for a mission. The open-circuit voltage, 23 V, is above the 22 V recommended for the GV-5, so use 34 cells with it.
 - **For trials and short passages (D7-B):** one commercial 10 W, 12 V panel on the aft end of the same lid, at u 809–1150. It uses the same controller and wiring. It weighs about 1.1 kg, high and aft.
+
+Details in [`solar power/`](solar%20power/).
 
 ## D8. Watertight bulkheads
 

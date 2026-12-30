@@ -11,6 +11,7 @@ Where every kilogram goes, how the boat floats with it, and how strongly it come
 | [`weight_schedule.csv`](weight_schedule.csv) | The reference schedule, with a range and the source of each mass. |
 | [`gz_curves.csv`](gz_curves.csv) | KN and GZ every 5° of heel for the three conditions below. |
 | [`gz_curves.png`](gz_curves.png) | The plot of the two hull options. |
+| [`data/`](data/) | Offsets, waterlines, hydrostatics, lead and cross curves of the V3: see [below](#hull-data). |
 
 Coordinates are the ones used in the whole repository, in mm: **u** aft of the stem head, **z** above the design waterline (DWL).
 
@@ -79,6 +80,23 @@ A 10 W framed panel for trials, 1.1 kg at u 980 and z +165, can take the place o
 With the reference schedule the boat trims about 42 mm by the stern, and the transom sits about 15 mm in the water. It takes 0.62 kg·m to level it. The lead alone already sits aft of the centre of buoyancy, because of the shape of the fin.
 
 Moving the battery and the electronics to u 420 would leave about 16 mm. That place is in the forward compartment, which has no hatch, so it is not a solution as the boat is drawn. The other ways are a small trim weight forward or a different shape of the lead.
+
+## Hull data
+
+The tables of the V3 as drawn, in [`data/`](data/), to use in a spreadsheet or a program. An empty cell means that the line does not cut the hull there.
+
+| File | Content |
+|---|---|
+| [`offsets.csv`](data/offsets.csv) | Half-breadths on 10 waterlines and heights on 6 buttocks, at stations 0 to 11. |
+| [`waterlines.csv`](data/waterlines.csv) | Half-breadths every 50 mm of length, on the same waterlines. |
+| [`hydrostatics.csv`](data/hydrostatics.csv) | Displacement, centres, metacentres and coefficients, every 2 mm from z −120 to +124. Upright, level trim, sea water of 1025 kg/m³. |
+| [`lead_in_fin.csv`](data/lead_in_fin.csv) | Volume, mass and centre of cast lead inside the fin, every 5 mm of height, for a 1 mm skin and 11.34 kg/L. |
+| [`cross_curves_KN.csv`](data/cross_curves_KN.csv) | KN from 16 to 30 kg and from 0° to 90° of heel, measured from the DWL. |
+
+- They come from a grid of the V3 surface, 10 mm along the hull and 2.5 mm in height. Lengths are good to about ±10 mm: the grid gives 1100 mm on the waterline, and the surface about 1093.
+- `z_bottom` includes the fin. At the edges of the fin it is up to 8 mm too deep: sheet A-03 has the true values.
+- `lead_in_fin.csv` is for lead cast inside the fin. The fin-tip casting of the two hull options leaves 1.2 mm all round, and is 122.6 mm high for the same 10.5 kg.
+- To build, use the drawings and the 1:1 templates, not these tables.
 
 ## Flooding
 
