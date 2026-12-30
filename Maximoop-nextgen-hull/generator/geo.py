@@ -2,7 +2,7 @@ import numpy as np, trimesh, manifold3d as m3, open3d as o3d, shapely.geometry a
 from shapely.ops import unary_union, polygonize
 from skimage.measure import marching_cubes
 from scipy.interpolate import interp1d
-W='/home/claude/v4/'
+W='work/v4/'
 import os
 VAR=os.environ.get('VAR','long'); INSET=float(os.environ.get('INSET','1.2')); OUTD=W+'hull/'
 def T(M):
@@ -25,7 +25,7 @@ def section(axis,c):
     n=np.zeros(3);n[axis]=1; s=ot.section(plane_origin=n*c,plane_normal=n); k=[i for i in range(3) if i!=axis]
     return max(polygonize(unary_union([sg.LineString(d[:,k]) for d in s.discrete])),key=lambda p:p.area)
 from OCP.IGESControl import IGESControl_Reader
-r=IGESControl_Reader(); r.ReadFile('/home/claude/src/v3.igs'); r.TransferRoots(); F6=cq.Shape.cast(r.OneShape()).Faces()[6]
+r=IGESControl_Reader(); r.ReadFile('work/src/v3.igs'); r.TransferRoots(); F6=cq.Shape.cast(r.OneShape()).Faces()[6]
 v,t=F6.tessellate(0.05,0.05); dk=trimesh.Trimesh([(76.22-p.x,p.y,p.z) for p in v],t)
 g=[]
 for x in np.arange(20,1179,5):

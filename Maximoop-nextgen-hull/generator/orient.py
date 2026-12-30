@@ -1,5 +1,5 @@
 import numpy as np,trimesh,glob,os,json
-V=os.environ.get('VAR','long'); W='/home/claude/v4/hull/'
+V=os.environ.get('VAR','long'); W='work/v4/hull/'
 def R(rows): return np.array(rows,float)
 A={}
 aft_down=lambda c:(R([[0,0,1],[0,-1,0],[-1,0,0]]))  # zp=-u ; xp=z ; yp=-y
