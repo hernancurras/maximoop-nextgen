@@ -34,11 +34,11 @@ All 59 parts are closed, valid solids, and a clash check found no part running i
 | Counterweight | 269 g of lead, centred 330 mm ahead of the axis |
 | Turning mass | ≈ 1315 g, estimated, with the items listed below as not modelled |
 
-## Changes from the construction drawings
+## Changes from the first version of the drawings
 
-The construction drawings (rev 1.8) and the unified design file still show the old values.
+The [construction drawings](../drawing%20plans/) have these values since rev 1.9. Drawings of rev 1.8 or older still show the old ones.
 
-| Item | Drawings | Here | Why |
+| Item | Up to rev 1.8 | Now | Why |
 |---|---|---|---|
 | Tail shaft | 475 mm | 445 mm | It ran into the 8 mm strut. |
 | Counterweight lead | 324 g | 269 g | A 30 x 40 mm cylinder with a 12 mm hole weighs 269 g. |
