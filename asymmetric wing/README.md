@@ -1,4 +1,4 @@
-# Asymmetric wing sail: two versions (2026-12-30)
+# Asymmetric wing sail: two versions
 
 A rigid wing with a crescent-shaped section, turned by an actuator at the mast. **The wing is the design of Prof. Paul H. Miller, U.S. Naval Academy (USNA).** The drawings here adapt it to the mast position of this boat. It is a **candidate fourth rig**; the [rigid wing with a tail](../rigid%20wing%20Sail/) is still the first choice.
 
