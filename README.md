@@ -1,5 +1,8 @@
 # MaxiMOOP next generation
 
+<p align="center"><img src="images/maximoop-v3-rigid-wing.png" alt="MaxiMOOP V3 with the free-rotating rigid wing, solar panel on deck and transom-hung rudder" width="480"></p>
+<p align="center"><em>MaxiMOOP V3 with the rigid wing, rendered from the CAD. The outer glass skin of the wing and the rudder fittings are not shown.</em></p>
+
 This repository contains the next generation of the [MaxiMOOP](https://www.sailbot.org/maximoop/) autonomous sailing platform. It is a 1.19 m boat **based on the MaxiMOOP V3**: it keeps the V3 hull and fin shape, and adds new rigs, new construction details and the documentation of the design work done after the V3.
 
 The original designs, plans and electrical diagrams of the V3 are in the reference repository, [hernancurras/maximoop](https://github.com/hernancurras/maximoop). If you have any problem or suggestion on the design please file an issue.
