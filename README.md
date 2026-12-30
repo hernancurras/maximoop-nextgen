@@ -28,6 +28,7 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`rudder drive/`](rudder%20drive/) | Stern hatch and three actuator modules for the rudder: comparison, torques, servos, tests and open points. |
 | [`weight and stability/`](weight%20and%20stability/) | Weight schedule, righting arm for the moulded and the printed hull, trim and flooding, with CSV files. |
 | [`design-decisions.md`](design-decisions.md) | The 16 design decisions, D1 to D16, with the reason for each one. |
+| [`open-points.md`](open-points.md) | Six points still to define, P1 to P6, with the options and what would settle each one. |
 
 Inside each hull option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
 
