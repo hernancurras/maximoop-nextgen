@@ -1,4 +1,4 @@
-# Soft sail: balanced lug and sloop (2026-12-30)
+# Soft sail: balanced lug and sloop
 
 Two soft rigs for the same mast position as the [rigid wing](../rigid%20wing%20Sail/), 480 mm aft of the stem head. The **balanced lug** is the one recommended for long passages. The **sloop** suits lake trials and racing. The rigid wing is still the first-choice rig of the boat.
 
