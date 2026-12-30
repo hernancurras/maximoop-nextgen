@@ -24,6 +24,7 @@ A rigid wing with a crescent-shaped section, turned by an actuator at the mast. 
 | Foam core | Six halves | Four halves, one upper piece and a tip block |
 | Turning mass with the hub, estimated | ≈ 0.56 kg | ≈ 0.54 kg |
 | Drawings | 5 sheets, D-01 to D-05 | 9 sheets, C-01 to C-08 |
+| 3D model | [2019 model, Rhino](https://github.com/hernancurras/maximoop/blob/main/original-designs/MaxiMOOPv3%20for%20Toby%202019.3dm), in the reference repository | [STEP](v4/MaxiMOOP_wing_v4.step) |
 
 "V3.2" and "v4" are versions of the wing, not of the hull. V3.2 is the name used in this repository for the 2019 wing.
 
@@ -75,6 +76,6 @@ Wing design: **Prof. Paul H. Miller, U.S. Naval Academy (USNA)**, with C. Judge,
 **License: MIT**, the same as the rest of the repository. See [`LICENSE`](../LICENSE).
 
 - **V3.2:** the 2019 model is public in the reference repository, also under MIT: [`MaxiMOOPv3 for Toby 2019.3dm`](https://github.com/hernancurras/maximoop/blob/main/original-designs/MaxiMOOPv3%20for%20Toby%202019.3dm).
-- **v4:** Prof. Miller shared the model for this project. The MIT license is assumed for its shape, and his express confirmation is pending.
+- **v4:** Prof. Miller shared the model for this project. It is here as a [STEP file](v4/MaxiMOOP_wing_v4.step). The MIT license is assumed for it, and his express confirmation is pending.
 
 1. P. Miller, C. Judge, D. Sewell, S. Williamson, "An Alternative Wing Sail Concept for Small Autonomous Sailing Craft", in *Robotic Sailing 2017: Proceedings of the 10th International Robotic Sailing Conference*, Springer, 2018. https://doi.org/10.1007/978-3-319-72739-4_1

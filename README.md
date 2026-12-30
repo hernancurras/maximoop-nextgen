@@ -24,7 +24,7 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`Maximoop-nextgen-hull/generator/`](Maximoop-nextgen-hull/generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, computed performance, build notes and open points. |
 | [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan and sheet loop, anchorages, mast foot, resins, main data and open points. |
-| [`asymmetric wing/`](asymmetric%20wing/) | Crescent-section rigid wing designed by Prof. Paul H. Miller, USNA, adapted to this boat, in two alternatives, [V3.2](asymmetric%20wing/V3.2/) and [v4](asymmetric%20wing/v4/): A3 construction drawings, 1:1 templates as DXF, comparison, loads and open points. |
+| [`asymmetric wing/`](asymmetric%20wing/) | Crescent-section rigid wing designed by Prof. Paul H. Miller, USNA, adapted to this boat, in two alternatives, [V3.2](asymmetric%20wing/V3.2/) and [v4](asymmetric%20wing/v4/): A3 construction drawings, 1:1 templates as DXF, the v4 shape as STEP, comparison, loads and open points. |
 | [`drawing plans/`](drawing%20plans/) | Construction drawings, rev 1.9: 26 sheets for the hull, the appendages and the first three rigs, as an A3 PDF to scale and an A4 PDF. |
 | [`rudder drive/`](rudder%20drive/) | Stern hatch and three actuator modules for the rudder: comparison, torques, servos, tests and open points. |
 | [`weight and stability/`](weight%20and%20stability/) | Weight schedule, righting arm for the moulded and the printed hull, trim and flooding, and the hull tables as CSV files. |
@@ -94,7 +94,7 @@ A fourth rig is a candidate, on the same mast position:
 | Rigid wing CAD (STEP), version without flap | [Here](rigid%20wing%20Sail/) |
 | Soft rig design, balanced lug and sloop (A4 document, no CAD yet) | [Here](soft%20Sail/) |
 | Construction drawings, rev 1.9 (A3 to scale, and A4): hull, appendages and the first three rigs | [Here](drawing%20plans/) |
-| Asymmetric wing, V3.2 and v4: construction drawings (A3) and 1:1 templates (DXF) | [Here](asymmetric%20wing/) |
+| Asymmetric wing, V3.2 and v4: construction drawings (A3) and 1:1 templates (DXF); v4 also as STEP | [Here](asymmetric%20wing/) |
 | Design decisions log | [Here](design-decisions.md) |
 | Lines plan, bulkheads and hydrostatics | On sheets A-02 to A-04 and A-08 of the [drawings](drawing%20plans/), and as [CSV files](weight%20and%20stability/#hull-data). First version, with bulkhead templates, in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
 | Wing study | [Computed performance](rigid%20wing%20Sail/performance.md) and [build notes](rigid%20wing%20Sail/build-notes.md) |
