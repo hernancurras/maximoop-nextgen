@@ -55,7 +55,7 @@ Every load has to justify its consumption, and whatever is not needed to navigat
 
 ## D4. First-choice rig: free-rotating wing with a tail
 
-- **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m² was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017), but it had a cambered section and no tail, so it supports the size and not the section.
+- **Why:** the actuator moves only the tail, not the whole load of the sail. If it fails, the wing swings into the wind. A wing of 0.3 m² was already tried on a MaxiMOOP by the U.S. Naval Academy (Robotic Sailing 2017).
 - **Version to build:** tail only. A flap of 30 % linked to the tail would add about 5–15 % to the average speed towards a target in the prediction model, most in light wind. It stays as a later version, and the ribs carry its hinge line.
 - **Alternatives kept:** the two [soft rigs](soft%20Sail/), on the same mast position.
 - **Open:** power and signal across the rotating joint. A slip ring is drawn. The evidence for a symmetric section is [P1](open-points.md#p1-evidence-for-the-symmetric-wing).
