@@ -19,6 +19,7 @@ The V3 remixed for 3D printers, with the mould, is also on Printables: [MaxiMoop
 | [`Maximoop-nextgen-hull/female-mould/`](Maximoop-nextgen-hull/female-mould/) | Printed female mould for laminating the hull and fin: STL files, build order and a table per piece. |
 | [`Maximoop-nextgen-hull/generator/`](Maximoop-nextgen-hull/generator/) | The scripts that made the parts, for reference. They do not run as they are: they use fixed paths and intermediate files that are not included, and they need the source surface. |
 | [`rigid wing Sail/`](rigid%20wing%20Sail/) | Free-rotating rigid wing with a tail: STEP files of the whole wing and of each of its 59 parts, main data, open points and a table per part. |
+| [`soft Sail/`](soft%20Sail/) | Two soft rigs, balanced lug and sloop: A4 design document, side views, sloop deck plan, main data and open points. |
 
 Inside each hull option, `large_printer_300x300x250/` and `small_printer_200x200x200/` give the bed size in mm that each piece fits. Every STL is in millimetres, at true scale and already turned to its print side. PETG is the intended material: PLA softens near 55 °C.
 
@@ -49,11 +50,14 @@ The same as in the reference repository, in mm:
 Three rigs have been designed around one mast position, 480 mm aft of the stem head:
 
 - **[Free-rotating rigid wing with a tail](rigid%20wing%20Sail/)**, the first choice, 0.33 m². It trims itself, so the actuator moves only the tail, and it swings into the wind if the actuator fails. A version with a flap is planned for later.
-- **Balanced lug**, 0.45 m²: one battened sail on an unstayed rotating mast, the simplest to build.
-- **Sport sloop**, 0.49 m²: main and self-tacking jib on a stayed mast.
+- **[Balanced lug](soft%20Sail/#balanced-lug)**, 0.45 m²: one battened sail on an unstayed rotating mast, the simplest to build and the soft rig recommended for long passages.
+- **[Sloop](soft%20Sail/#sloop)**, 0.49 m²: main and self-tacking jib on a mast with shrouds and a split backstay, for lake trials and racing.
 
 <p align="center"><a href="rigid%20wing%20Sail/"><img src="rigid%20wing%20Sail/rigid_wing_v2.png" alt="Rigid wing v2: ribs, balsa nose and foam upper wing, with the tail aft and the lead counterweight forward" width="420"></a></p>
 <p align="center"><em>The rigid wing v2, rendered from the CAD. The outer glass skin is not shown.</em></p>
+
+<p align="center"><a href="soft%20Sail/"><img src="soft%20Sail/balanced_lug.png" alt="Balanced lug on the V3 hull, side view" width="380"> <img src="soft%20Sail/sloop.png" alt="Sloop on the V3 hull, side view" width="380"></a></p>
+<p align="center"><em>The two soft rigs, balanced lug and sloop, to scale on the V3 hull.</em></p>
 
 ### Construction details
 
@@ -67,16 +71,17 @@ Three rigs have been designed around one mast position, 480 mm aft of the stem h
 
 ### Documentation
 
-**Only the print sets and the rigid wing CAD are here so far.** The rest is to be added.
+**Only the print sets, the rigid wing CAD and the soft rig design are here so far.** The rest is to be added.
 
 | Subject | Status |
 |---|---|
 | Print sets for the hull, fin and female mould, with build notes | Here |
 | Rigid wing CAD (STEP), version without flap | [Here](rigid%20wing%20Sail/) |
+| Soft rig design, balanced lug and sloop (A4 document, no CAD yet) | [Here](soft%20Sail/) |
 | Design decisions log | To be added |
 | Lines plan, bulkhead templates and hydrostatics | First version in [`plans/`](https://github.com/hernancurras/maximoop/tree/main/plans) of the reference repository |
 | Construction drawings, A3 | To be added |
-| Wing and soft rig studies and drawings | To be added |
+| Wing study and drawings, soft rig construction drawings | To be added |
 | Rudder, actuator and servo studies | First version of the rudder in the reference repository |
 | Weight schedule, ballast and stability | To be added |
 | Electrical architecture and solar array | First version in [`diagrams/`](https://github.com/hernancurras/maximoop/tree/main/diagrams) of the reference repository |
