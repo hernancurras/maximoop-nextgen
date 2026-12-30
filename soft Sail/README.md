@@ -12,11 +12,12 @@ Side views to scale. The dashed outlines are the reduced sails for strong wind.
 
 | File | Content |
 |---|---|
-| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 14 pages, A4: sails, spars, deck plan, performance, sheet travel, loads, sloop anchorages and trials. |
+| [`soft_rig_options_A4.pdf`](soft_rig_options_A4.pdf) | The full design document, 15 pages, A4: sails, spars, deck plan, performance, sheet travel, loads, sloop anchorages, mast foot, resins and trials. |
 | [`balanced_lug.png`](balanced_lug.png) | Side view of the lug. |
 | [`sloop.png`](sloop.png) | Side view of the sloop. |
 | [`sloop_deck_plan.png`](sloop_deck_plan.png) | Deck plan of the sloop, with numbered items. |
 | [`sloop_anchorages.png`](sloop_anchorages.png) | Sections of the four sloop anchorages. |
+| [`mast_foot.png`](mast_foot.png) | Sections of the mast foot, for both rigs. |
 
 There are no CAD files for these rigs yet.
 
@@ -121,7 +122,7 @@ Loads for sizing the fittings, estimated for a 20 m/s gust. The proof load is tw
 
 ### Anchorages in a laminated glass hull
 
-These details are for a hull laminated in fibreglass, for example in the [female mould](../Maximoop-nextgen-hull/female-mould/), not for the [printed hull](../Maximoop-nextgen-hull/printed-hull/). They assume 800 g/m² of glass in epoxy, about 1.2 mm thick, and a deck of 3 mm plywood with 200 g/m² on each face.
+These details are for a hull laminated in fibreglass, for example in the [female mould](../Maximoop-nextgen-hull/female-mould/), not for the [printed hull](../Maximoop-nextgen-hull/printed-hull/). They assume 800 g/m² of glass in polyester, about 1.2 mm thick, and a deck of 3 mm plywood with 200 g/m² on each face in epoxy.
 
 <p align="center"><img src="sloop_anchorages.png" alt="Sections of the shroud chainplate, jib pivots, main sheet bridle and backstay fitting" width="800"></p>
 
@@ -138,6 +139,8 @@ Add a local patch of 2 x 200 g/m², 150 long and 120 high, to the hull behind ea
 
 **Bond the knees and doublers to the hull before the deck goes on**: the forward compartment has no hatch, so it cannot be reached later. Seal every hole and slot in the deck with epoxy. The PDF gives the full build order and the stresses.
 
+See [Resins](#resins) before you bond anything.
+
 **Open points**
 
 - The jib boom would hit a forestay fixed at the stem. The proposal is to land the forestay on the jib boom, at the jib tack.
@@ -145,4 +148,34 @@ Add a local patch of 2 x 200 g/m², 150 long and 120 high, to the hull behind ea
 - The shrouds stop the main boom at about 62°, so the sail cannot be set square on a run.
 - The backstay has to be unhooked to lift the solar panel.
 - The masthead crane that holds the backstay is not designed yet.
-- The mast pushes down with about 750 N in a 20 m/s gust. The floor of the mast box has not been checked for that load.
+
+## Mast foot, both rigs
+
+The sloop's mast pushes down with about 750 N in a 20 m/s gust. The unstayed mast of the lug pushes sideways at its foot with about 340 N. The same foot takes both.
+
+<p align="center"><img src="mast_foot.png" alt="Mast foot, section at u 480 and section on the centreline" width="800"></p>
+
+| Part | Size |
+|---|---|
+| Socket | Ø30 outside, closed foot, 228 deep, set in a groove about 1 deep in the bulkhead and bonded with a full-height epoxy fillet |
+| Pad | 9 mm birch ply, 60 x 40 |
+| Floor web | 9 mm birch ply, cut to the hull section from 79 to 115 below the DWL, tabbed on both faces with 2 x 200 g/m² |
+| Partner doubler | 6 mm birch ply under the deck, around the socket |
+
+The downward load has two paths, the bond to the bulkhead and the floor web. Each one was checked alone for 1500 N, twice the gust load. Fit all of it before the deck.
+
+## Resins
+
+To cut cost, the first hull uses polyester for the laminate and epoxy for everything bonded to it. **Epoxy throughout is the better choice, above all for a boat meant for ocean passages.**
+
+| Work | Resin |
+|---|---|
+| Hull and fin laminate, local patches | Polyester laminating resin |
+| Knees, doublers, tabs, bulkhead and mast foot | Epoxy |
+| Deck faces and hull-to-deck joint | Epoxy |
+| Lead joint and the glass over it | Epoxy |
+| Barrier coats below the waterline | Epoxy, several coats |
+
+- Apply epoxy over cured polyester, never polyester over cured epoxy.
+- Remove any wax with solvent and sand to a dull surface before each bond.
+- If you use the printed PETG mould, test polyester on a sample first, with the real barrier and release agent. Styrene may attack PETG.
